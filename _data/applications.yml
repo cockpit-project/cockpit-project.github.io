@@ -564,3 +564,12 @@ update-gaps:
     network data set up, also security issues Ubuntu has not fixed yet and
     fixes released upstream. Read only. English and German. Packages for
     Debian and Ubuntu from packages.azentrius.com.
+server-checks:
+  title: Server Checks
+  package: cockpit-server-checks
+  source: https://github.com/iadminiserversupport/cockpit-server-checks
+  issues: https://github.com/iadminiserversupport/cockpit-server-checks/issues
+  license: MIT
+  description: |
+    Checks `systemd` service health and TLS/SSL certificate expiration dates
+    from the Cockpit web console.
