@@ -154,6 +154,21 @@ ha-cluster:
 #   description: |
 #     Leapp is an OS and application modernization framework. It is used to upgrade Red Hat Enterprise Linux. (For example: Upgrading RHEL 7 to 8.)
 
+gpu:
+  title: GPU
+  source: https://github.com/fr3on/cockpit-gpu
+  issues: https://github.com/fr3on/cockpit-gpu/issues
+  license: MIT
+  description: |
+    Live statistics and a saved history for AMD, NVIDIA and Intel GPUs:
+    utilization, memory, power, temperature, fan and clock, and the processes
+    using each GPU, linked to their systemd services. A small user service
+    records a sample every 10 seconds and keeps 14 days, shown in the layout
+    of Metrics and history with hourly rows, spikes and the process behind
+    each one. Runs as the logged-in user, needs nothing but Python 3, and
+    installs per user with a script. Verified on AMD; NVIDIA and Intel are
+    implemented but not yet verified on real hardware.
+
 pitstore:
   title: PitStore
   source: https://github.com/PeanutSkillz/pitstore
