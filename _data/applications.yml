@@ -564,3 +564,17 @@ update-gaps:
     network data set up, also security issues Ubuntu has not fixed yet and
     fixes released upstream. Read only. English and German. Packages for
     Debian and Ubuntu from packages.azentrius.com.
+
+bluetooth:
+  title: Bluetooth
+  package: cockpit-bluetooth
+  source: https://github.com/Vivswan/cockpit-bluetooth
+  issues: https://github.com/Vivswan/cockpit-bluetooth/issues
+  license: Individual and Small Organization License 1.1.0
+  description: |
+    Manage Bluetooth from the browser: scan for devices, pair with every
+    prompt kind, trust, connect, block, rename and forget them. Set the
+    adapter's power, discoverable and pairable state. The page reports a
+    radio switched off and offers Unblock for a software block. Cockpit 314
+    and later, BlueZ 5.50 and later. RPM, DEB and a PKGBUILD with each GitHub
+    release, and a Nix flake with a NixOS module.
