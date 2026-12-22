@@ -564,3 +564,14 @@ update-gaps:
     network data set up, also security issues Ubuntu has not fixed yet and
     fixes released upstream. Read only. English and German. Packages for
     Debian and Ubuntu from packages.azentrius.com.
+
+rsync:
+  title: Rsync
+  package: cockpit-rsync
+  source: https://github.com/engcurious/cockpit-rsync
+  issues: https://github.com/engcurious/cockpit-rsync/issues
+  license: LGPL-2.1-or-later
+  description: |
+    Manage local file synchronization tasks using rsync.
+    Preview changes, schedule automatic synchronization with
+    systemd timers, and monitor task execution.
