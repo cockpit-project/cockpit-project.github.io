@@ -564,3 +564,20 @@ update-gaps:
     network data set up, also security issues Ubuntu has not fixed yet and
     fixes released upstream. Read only. English and German. Packages for
     Debian and Ubuntu from packages.azentrius.com.
+
+media-browser:
+  title: Media Browser
+  package: cockpit-media-browser
+  source: https://github.com/leuyim/cockpit-media-browser
+  issues: https://github.com/leuyim/cockpit-media-browser/issues
+  license: MIT
+  description: |
+    Standalone, zero-CDN media previewer, file manager, and 50 MiB streaming
+    code editor for Cockpit (no dependency on cockpit-files and no Node.js
+    runtime). Supports image/video thumbnail grids (optional ffmpeg), zoomable
+    lightbox, seekable HTML5 video and audio players, isolated PDF previews,
+    Drag & Drop folder uploads, ZIP downloads, visual chmod editor, FreeDesktop
+    recoverable Trash, bookmarks, color tags, and 6 languages (English,
+    Spanish, Portuguese, French, German, and Simplified Chinese). Hardened
+    against OWASP Top 10 with strict CSP. User-space one-liner plus `.deb` and
+    `.rpm` packages on GitHub Releases.
