@@ -564,3 +564,14 @@ update-gaps:
     network data set up, also security issues Ubuntu has not fixed yet and
     fixes released upstream. Read only. English and German. Packages for
     Debian and Ubuntu from packages.azentrius.com.
+
+notifications:
+  title: Notifications
+  package: cockpit-notifications
+  source: https://github.com/engcurious/cockpit-notifications
+  issues: https://github.com/engcurious/cockpit-notifications/issues
+  license: LGPL 2.1
+  description: |
+    View and manage email notifications for Linux system services
+    directly from Cockpit. Monitor service status, review existing
+    notification settings and configure email alerts.
