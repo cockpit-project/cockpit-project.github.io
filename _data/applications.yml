@@ -564,3 +564,18 @@ update-gaps:
     network data set up, also security issues Ubuntu has not fixed yet and
     fixes released upstream. Read only. English and German. Packages for
     Debian and Ubuntu from packages.azentrius.com.
+
+dw-terminal:
+  title: DW Terminal
+  package: cockpit-dw-terminal
+  homepage: https://leuyim.github.io/cockpit-DW-terminal/
+  source: https://github.com/leuyim/cockpit-DW-terminal
+  issues: https://github.com/leuyim/cockpit-DW-terminal/issues
+  license: MIT
+  description: |
+    Persistent tmux and PTY WebGL terminal plugin for Cockpit built as a
+    zero-CDN self-contained Rollup bundle. Features session persistence across
+    reloads, smart mouse and copy/paste handling, collapsible roll-up UI,
+    RO/USER/ADMIN role permissions, 8 color themes, and 6 languages. Hardened
+    against OWASP Top 10 with strict CSP. Available via user-space installer
+    plus `.deb`, `.rpm`, and `.tar.gz` packages on GitHub Releases.
